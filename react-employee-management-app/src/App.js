@@ -1,17 +1,14 @@
 import './App.css';
-import Employees from './components/Employees';
-import Footer from './components/Footer';
-import Navbar from './components/Navbar';
-
+import Home from './pages/Home'
+import {Routes,Route} from 'react-router-dom'
 function App() {
   
   return (
     <div>
-      <Navbar />
-      <main>
-        <Employees />
-      </main>
-      <Footer />
+      <Routes>
+        <Route path="/" element={<Home />}/>
+      </Routes>
+      
     </div>
   );
 }
