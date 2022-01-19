@@ -1,15 +1,12 @@
 import React from 'react'
 import Employees from '../components/Employees';
-import Footer from '../components/Footer';
-import Navbar from '../components/Navbar';
+import Layout from '../components/Layout';
 const Home = () => {
     return (
         <div>
-            <Navbar />
-            <main>
-                <Employees />
-            </main>
-            <Footer />
+            <Layout>
+                <Employees /> 
+            </Layout>
         </div>
     )
 }
