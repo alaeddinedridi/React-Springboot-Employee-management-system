@@ -1,0 +1,19 @@
+.row{
+    display:flex;
+    padding:.5rem 0;
+    border-bottom: 1px solid grey;
+}
+
+.col{
+    width:25%;
+}
+
+.container{
+    min-height:100vh;
+    padding-top: 1rem;
+}
+
+.label{
+    font-size: 1.1rem;
+    font-weight:600;
+}
