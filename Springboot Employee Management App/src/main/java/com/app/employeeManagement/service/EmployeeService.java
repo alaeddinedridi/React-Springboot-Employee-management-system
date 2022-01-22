@@ -12,4 +12,5 @@ public interface EmployeeService {
 	public Employee addEmployee(Employee employee);
 	public ResponseEntity<Employee> getEmployeeById(long id);
 	public ResponseEntity<Employee> updateEmployee(long id, Employee employee);
+	public String deleteEmployee(long id);
 }
