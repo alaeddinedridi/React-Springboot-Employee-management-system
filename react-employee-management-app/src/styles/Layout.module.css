@@ -1,0 +1,24 @@
+.footer{
+    padding:1rem;
+    color:white;
+    background-color:cadetblue;
+    text-align: center;
+}
+
+.navbar{
+    padding:1rem;
+    color:white;
+    background-color:cadetblue;
+    display:flex;
+    justify-content: space-between;
+}
+
+.navitems{
+    width:75%;
+    display:flex;
+}
+
+.container{
+    min-height:100vh;
+    padding-top: 1rem;
+}
