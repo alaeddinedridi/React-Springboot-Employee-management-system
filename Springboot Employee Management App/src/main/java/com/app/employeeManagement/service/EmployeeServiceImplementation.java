@@ -43,12 +43,6 @@ public class EmployeeServiceImplementation implements EmployeeService {
 		Employee updatedEmployee = employeeRepository.save(newEmployee);
 		return ResponseEntity.ok(updatedEmployee);
 	}
-
-	@Override
-	public String deleteEmployee(long id) {
-		employeeRepository.deleteById(id);
-		return "Deleted";
-	}
 	
 	
 	

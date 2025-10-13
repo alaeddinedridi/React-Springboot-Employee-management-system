@@ -9,7 +9,6 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />}/>
         <Route path="employee/add" element={<AddEmployee />} />
-        <Route path="employee/update/:id" element={<AddEmployee />} />
       </Routes>
       
     </div>
